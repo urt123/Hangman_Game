@@ -37,12 +37,10 @@ Software Development  Project
 
 ## Scoring
 
-| Event | Points |
-|---|---|
-| Each correct letter | +10 |
-| Using the hint (once per word) | -5 |
-| Winning bonus | 20 for every chance you still have |
-| Losing | The points from correct letters minus hint cost, never below 0 |
+ Each correct letter ---- +10 
+ Using the hint (once per word) ---- -5 
+ Winning bonus---- 20 for every chance you still have 
+ Losing ---- The points from correct letters minus hint cost, never below 0 
 
 You need at least 5 points to use the hint, so guess one correct letter first.
 
@@ -76,10 +74,3 @@ hangman-game/
 ├── .gitignore
 └── README.md
 ```
-
-## Notes
-
-- `allowPublicKeyRetrieval: true` in `db.js` is for a local MySQL server only. Use TLS on a real server.
-- Games in progress live in server memory, so restarting the server ends them. Saved history stays in MySQL.
-- The **Clear History** button has no login, so anyone who opens the game can delete the scoreboard. Add an admin check before putting the game online.
-- Never upload your `.env` file. The included `.gitignore` already excludes it.
